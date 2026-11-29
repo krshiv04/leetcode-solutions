@@ -216,6 +216,7 @@ My LeetCode solutions and DSA practice in C++, SQL.
 | [0445-add-two-numbers-ii](https://github.com/krshiv04/leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
 | [0503-next-greater-element-ii](https://github.com/krshiv04/leetcode-solutions/tree/master/0503-next-greater-element-ii) |
 | [0844-backspace-string-compare](https://github.com/krshiv04/leetcode-solutions/tree/master/0844-backspace-string-compare) |
+| [0901-online-stock-span](https://github.com/krshiv04/leetcode-solutions/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/krshiv04/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Monotonic Stack
 |  |
@@ -224,6 +225,7 @@ My LeetCode solutions and DSA practice in C++, SQL.
 | [0084-largest-rectangle-in-histogram](https://github.com/krshiv04/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/krshiv04/leetcode-solutions/tree/master/0085-maximal-rectangle) |
 | [0503-next-greater-element-ii](https://github.com/krshiv04/leetcode-solutions/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/krshiv04/leetcode-solutions/tree/master/0901-online-stock-span) |
 ## Matrix
 |  |
 | ------- |
@@ -417,4 +419,12 @@ My LeetCode solutions and DSA practice in C++, SQL.
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/krshiv04/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
+## Design
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/krshiv04/leetcode-solutions/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/krshiv04/leetcode-solutions/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
