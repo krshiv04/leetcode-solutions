@@ -214,6 +214,7 @@ My LeetCode solutions and DSA practice in C++, SQL.
 | [0042-trapping-rain-water](https://github.com/krshiv04/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/krshiv04/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/krshiv04/leetcode-solutions/tree/master/0085-maximal-rectangle) |
+| [0225-implement-stack-using-queues](https://github.com/krshiv04/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/krshiv04/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/krshiv04/leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/krshiv04/leetcode-solutions/tree/master/0496-next-greater-element-i) |
@@ -392,6 +393,7 @@ My LeetCode solutions and DSA practice in C++, SQL.
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/krshiv04/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/krshiv04/leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -426,6 +428,7 @@ My LeetCode solutions and DSA practice in C++, SQL.
 ## Design
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/krshiv04/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0901-online-stock-span](https://github.com/krshiv04/leetcode-solutions/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
