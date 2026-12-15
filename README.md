@@ -45,6 +45,7 @@ My LeetCode solutions and DSA practice in C++, SQL.
 | [1029-two-city-scheduling](https://github.com/krshiv04/leetcode-solutions/tree/master/1029-two-city-scheduling) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/krshiv04/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/krshiv04/leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/krshiv04/leetcode-solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/krshiv04/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/krshiv04/leetcode-solutions/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2942-find-words-containing-character](https://github.com/krshiv04/leetcode-solutions/tree/master/2942-find-words-containing-character) |
@@ -255,6 +256,7 @@ My LeetCode solutions and DSA practice in C++, SQL.
 | [0867-transpose-matrix](https://github.com/krshiv04/leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [0885-spiral-matrix-iii](https://github.com/krshiv04/leetcode-solutions/tree/master/0885-spiral-matrix-iii) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/krshiv04/leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/krshiv04/leetcode-solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [3959-check-good-integer](https://github.com/krshiv04/leetcode-solutions/tree/master/3959-check-good-integer) |
 ## Divide and Conquer
 |  |
@@ -397,6 +399,7 @@ My LeetCode solutions and DSA practice in C++, SQL.
 | [0225-implement-stack-using-queues](https://github.com/krshiv04/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/krshiv04/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/krshiv04/leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/krshiv04/leetcode-solutions/tree/master/2073-time-needed-to-buy-tickets) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
